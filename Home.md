@@ -2,6 +2,9 @@ Welcome to the sessionOffload wiki!
 
 ***
 
+Sequence Diagram
+Packet Encapsulation between Switch and Application
+
 
 # Meetings
 To be scheduled
