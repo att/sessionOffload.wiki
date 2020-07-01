@@ -3,7 +3,8 @@ Welcome to the sessionOffload wiki!
 ***
 
 Sequence Diagram
-Packet Encapsulation between Switch and Application
+
+[Packet Encapsulation](https://github.com/att/sessionOffload/wiki/Encapsulation)
 
 
 # Meetings
