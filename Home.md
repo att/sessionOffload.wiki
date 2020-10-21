@@ -13,11 +13,11 @@ Sequence Diagram
 > > Updated cpp , basic python and python simulator reference implementations
 > > Updated README's for various aspects of the SmartNIC based solution
 
-|Date|Comment|
-|10/20/2020|Moved addSession to a stream interface so blocks of sessions could be sent in one message to improve performance|
-||Changed source and destination IP's to be socket inet_ton friendly for IPV4 and IPv6|
-||Updated cpp , basic python and python simulator reference implementations|
-||Updated README's for various aspects of the SmartNIC based solution|
+| Date | Comment |
+| 10/20/2020 | Moved addSession to a stream interface so blocks of sessions could be sent in one message to improve performance |
+| | Changed source and destination IP's to be socket inet_ton friendly for IPV4 and IPv6 |
+| | Updated cpp , basic python and python simulator reference implementations |
+| | Updated README's for various aspects of the SmartNIC based solution |
 
              
 
