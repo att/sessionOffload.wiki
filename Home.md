@@ -12,9 +12,9 @@ Sequence Diagram
 * Modified the structure of the addSessionResponse to optimize performance on the normal case of no errors
 * Changed getAllSessionsResponse to be an array instead of a stream so that the client could page through the responses
 * Add cacheTimeout so client could set a timeout parameter per session on the server
-* Substantial updates to reference implementations
+* Substantial updates to reference implementations both from the protobuf change and as a result of testing with a SmartNIC
 * Updated documentation to provide an example architecture for SmartNIC integration.
-* Many changes to the c/c++ reference implementation to reflect lessons from SmartNIC testing
+
 
 > 10/20/2020 - v1alpha4 Merged into master branch
 > > Moved addSession to a stream interface so blocks of sessions could be sent in one message to improve performance
