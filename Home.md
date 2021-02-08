@@ -14,8 +14,8 @@ Sequence Diagram
 * Add cacheTimeout so client could set a timeout parameter per session on the server
 * Substantial updates to reference implementations
 * Updated documentation to provide an example architecture for SmartNIC integration.
+* Many changes to the c/c++ reference implementation to reflect lessons from SmartNIC testing
 
-Many changes to the c/c++ reference implementation to reflect lessons from SmartNIC testing
 > 10/20/2020 - v1alpha4 Merged into master branch
 > > Moved addSession to a stream interface so blocks of sessions could be sent in one message to improve performance
 > > Changed source and destination IP's to be socket inet_ton friendly for IPV4 and IPv6
