@@ -8,12 +8,12 @@ Sequence Diagram
 
 # News
 2/7/2021 - v1alpha5 Merged into master branch
-Changes to error codes to use standard gRPC definitions where possible.
-Modified the structure of the addSessionResponse to optimize performance on the normal case of no errors
-Changed getAllSessionsResponse to be an array instead of a stream so that the client could page through the responses
-Add cacheTimeout so client could set a timeout parameter per session on the server
-Substantial updates to reference implementations
-Updated documentation to provide an example architecture for SmartNIC integration.
+* Changes to error codes to use standard gRPC definitions where possible.
+* Modified the structure of the addSessionResponse to optimize performance on the normal case of no errors
+* Changed getAllSessionsResponse to be an array instead of a stream so that the client could page through the responses
+* Add cacheTimeout so client could set a timeout parameter per session on the server
+* Substantial updates to reference implementations
+* Updated documentation to provide an example architecture for SmartNIC integration.
 
 Many changes to the c/c++ reference implementation to reflect lessons from SmartNIC testing
 > 10/20/2020 - v1alpha4 Merged into master branch
