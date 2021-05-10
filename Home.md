@@ -23,7 +23,10 @@ Sequence Diagram
 > > Updated README's for various aspects of the SmartNIC based solution
 
 
-             
+# Handy URLs
+
+* Documentation
+  [Doxygen site on github pages] (https://att.github.io/sessionOffload/)            
 
 # Meetings
 To be scheduled
