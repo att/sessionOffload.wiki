@@ -7,6 +7,11 @@ Sequence Diagram
 [Packet Encapsulation](https://github.com/att/sessionOffload/wiki/Encapsulation)
 
 # News
+5/11/2021 - v1beta1 Merged into master branch
+* Renamed statisticsRequestArgs to sessionRequestArgs
+* Renamed sessionResponseArray to sessionResponses
+* Removed Activation from protocol buffer definition and reference implementations. During implementation a better approach was identified and will be added in a later release. Config will be used until the new Activation approach is re-implemented.
+
 2/7/2021 - v1alpha5 Merged into master branch
 * Changes to error codes to use standard gRPC definitions where possible.
 * Modified the structure of the addSessionResponse to optimize performance on the normal case of no errors
@@ -16,11 +21,11 @@ Sequence Diagram
 * Updated documentation to provide an example architecture for SmartNIC integration.
 
 
-> 10/20/2020 - v1alpha4 Merged into master branch
-> > Moved addSession to a stream interface so blocks of sessions could be sent in one message to improve performance
-> > Changed source and destination IP's to be socket inet_ton friendly for IPV4 and IPv6
-> > Updated cpp , basic python and python simulator reference implementations
-> > Updated README's for various aspects of the SmartNIC based solution
+10/20/2020 - v1alpha4 Merged into master branch
+* Moved addSession to a stream interface so blocks of sessions could be sent in one message to improve performance
+* Changed source and destination IP's to be socket inet_ton friendly for IPV4 and IPv6
+* Updated cpp , basic python and python simulator reference implementations
+* Updated README's for various aspects of the SmartNIC based solution
 
 
 # Handy URLs
