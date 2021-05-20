@@ -7,6 +7,8 @@ Sequence Diagram
 [Packet Encapsulation](https://github.com/att/sessionOffload/wiki/Encapsulation)
 
 # News
+5/20/2021 - Official Release of v1.
+
 5/11/2021 - v1beta1 Merged into master branch
 * Renamed statisticsRequestArgs to sessionRequestArgs
 * Renamed sessionResponseArray to sessionResponses
